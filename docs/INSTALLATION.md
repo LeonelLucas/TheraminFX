@@ -31,3 +31,11 @@ python theremin.py
 ```
 
 A fresh-clone installation and automated dependency download have not yet been tested. The current guide uses manual acquisition of the official native binary package.
+
+## Troubleshooting
+
+- COM3 busy: close the serial monitor and any other bridge. Native mode can override `THEREMIN_SERIAL`; the Windows bridge currently hardcodes COM3.
+- GUI/audio unavailable: verify WSLg X11 and PulseAudio sockets and Docker Ubuntu integration.
+- FX save error: ensure `data/` exists and mount the directory, not the individual JSON file.
+- The Docker image must contain `piano.sf2`; check the build context and ignore rules.
+- Fresh-clone verification remains pending; the source archive does not include the SoundFont or data file, so this documentation review cannot verify their contents.

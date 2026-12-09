@@ -20,6 +20,14 @@ Desenvolvido por Lucas Leonel, o Theremin é um instrumento musical sem contato 
 - Teclado físico e display de sete segmentos.
 - Execução nativa no Windows ou container Docker integrado ao WSLg.
 
+## Interface e protótipo
+
+![Interface principal](docs/images/interface.webp)
+
+![Groovy FX](docs/images/groovy-fx.webp)
+
+![Protótipo físico](docs/images/hardware.webp)
+
 ## Arquitetura
 
 ```mermaid
@@ -47,8 +55,17 @@ Consulte os guias técnicos (em inglês):
 - [Benchmark](docs/BENCHMARK.md)
 - [Créditos e licenças](THIRD_PARTY_NOTICES.md)
 
+- [Referência do código](docs/SOURCE_CODE.md)
+- [Algoritmos](docs/ALGORITHMS.md)
+- [Firmware](docs/FIRMWARE.md)
+- [Comunicação](docs/COMMUNICATION.md)
+- [Containerização](docs/CONTAINERIZATION.md)
+- [Interface gráfica](docs/USER_INTERFACE.md)
+- [Contribuição](CONTRIBUTING.md)
+- [Licença MIT](LICENSE)
+
 ## Estado atual
 
-Execução nativa e containerizada, comunicação serial, abertura de pastas e persistência de efeitos confirmadas pelo desenvolvedor. Instalação em uma máquina limpa e benchmark comparativo ainda pendentes. Fotografias e screenshots serão adicionados posteriormente.
+Execução nativa e containerizada, comunicação serial, abertura de pastas e persistência de efeitos confirmadas pelo desenvolvedor. Instalação em uma máquina limpa e benchmark comparativo ainda pendentes. Capturas reais e fotografia do circuito estão incluídas.
 
 **Autor:** [Lucas Leonel](https://github.com/LeonelLucas).

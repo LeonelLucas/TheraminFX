@@ -89,10 +89,21 @@ On Windows, install Python 3.13, Docker Desktop with WSL2, Ubuntu with WSL integ
 | [Benchmark](docs/BENCHMARK.md) | Planned evaluation |
 | [Third-party notices](THIRD_PARTY_NOTICES.md) | Dependencies and licensing |
 
+| [Source code](docs/SOURCE_CODE.md) | Technical implementation |
+| [Algorithms](docs/ALGORITHMS.md) | Technical implementation |
+| [Firmware](docs/FIRMWARE.md) | Technical implementation |
+| [Communication](docs/COMMUNICATION.md) | Technical implementation |
+| [Containerization](docs/CONTAINERIZATION.md) | Technical implementation |
+| [User interface](docs/USER_INTERFACE.md) | Technical implementation |
+
 ## Status
 
-The developer reports successful native and container operation, serial communication, folder integration and FX persistence. Fresh-clone installation and comparative latency benchmarks remain unverified. Screenshots and circuit photographs will be added when available.
+The developer reports successful native and container operation, serial communication, folder integration and FX persistence. Fresh-clone installation and comparative latency benchmarks remain unverified. Actual screenshots and a circuit photograph are included.
 
 ## Author
 
 Lucas Leonel · [GitHub](https://github.com/LeonelLucas)
+
+## Contributing and license
+
+See [contribution guide](CONTRIBUTING.md), [MIT license](LICENSE) and [third-party notices](THIRD_PARTY_NOTICES.md).

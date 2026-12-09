@@ -34,3 +34,9 @@ Connect common cathode to GND and use a resistor in series with each segment (e.
 | R4 | D3 |
 
 D0/D1 are reserved for serial. Disconnect power before rewiring. Verify the physical display pinout against the exact part; the table specifies logical segments, not package pin numbers. Circuit photograph and full breadboard layout are pending.
+
+## Implementation notes
+
+![Actual prototype](images/hardware.webp)
+
+The firmware drives segment pins HIGH to illuminate them, consistent with a common-cathode display. Use current-limiting resistors for individual segments. Verify the physical display pinout before wiring; the source specifies Arduino pins, not physical package pin numbers. The keypad uses column pull-ups and active-low row scanning.
