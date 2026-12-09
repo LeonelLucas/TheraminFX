@@ -6,6 +6,36 @@
 
 <p align="center">English · <a href="README.pt-BR.md">Português</a></p>
 
+
+## 🎹 Software Interface
+
+A psychedelic 1970s-inspired interface featuring ten musical instruments,
+customizable scales, Greek modes, WAV recording and real-time spectrum analysis.
+
+<div align="center">
+  <img src="docs/images/interface.webp" width="850" alt="TheraminFX main interface">
+</div>
+
+## 🎛️ Groovy FX Studio
+
+Real-time audio processing with independent controls for reverb,
+delay, chorus, drive and volume, including customizable presets.
+
+<div align="center">
+  <img src="docs/images/groovy-fx.webp" width="750" alt="Groovy FX effects panel">
+</div>
+
+## 🔌 Hardware Prototype
+
+The physical prototype integrates an Arduino Uno R3, an HC-SR04
+ultrasonic sensor, a seven-segment display and a 16-button matrix
+keypad for hands-on musical control.
+
+<div align="center">
+  <img src="docs/images/hardware.webp" width="850" alt="Working Arduino prototype">
+  <p><i>Actual TheraminFX hardware prototype.</i></p>
+</div>
+
 ## Overview
 
 Theremin is a contactless musical instrument developed by Lucas Leonel. An Arduino Uno measures hand distance using an HC-SR04 ultrasonic sensor. A Python application translates distance into musical pitch, synthesizes sound with FluidSynth and processes audio in real time. A colorful 1970s-inspired interface provides instrument selection, scales, effects and recording. Unlike a traditional electromagnetic theremin, this prototype uses acoustic ranging.
