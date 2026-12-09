@@ -1,0 +1,14 @@
+.git
+.pio
+.vscode
+__pycache__
+**/__pycache__
+**/*.pyc
+.venv
+fluidsynth/
+GeneralUser-GS/
+gravacoes/
+*.zip
+*.wav
+theremin_original.py
+groovy_fx.json

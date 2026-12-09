@@ -1,0 +1,25 @@
+﻿services:
+  theremin:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    image: theremin:1.0.0
+    container_name: theremin
+
+    environment:
+      THEREMIN_SERIAL: "socket://host.docker.internal:7000"
+      THEREMIN_DOCKER: "1"
+      DISPLAY: ":0"
+      PULSE_SERVER: "unix:/mnt/wslg/PulseServer"
+
+    volumes:
+      - ./gravacoes:/app/gravacoes
+      - ./data:/app/data
+      - ./asound.conf:/etc/asound.conf:ro
+      - /mnt/wslg/PulseServer:/mnt/wslg/PulseServer:ro
+      - /mnt/wslg/.X11-unix:/tmp/.X11-unix:ro
+
+    stdin_open: true
+    tty: true
+

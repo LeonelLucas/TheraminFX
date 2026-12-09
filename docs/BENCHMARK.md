@@ -1,0 +1,3 @@
+# Benchmark plan
+
+Compare native Windows and Docker/WSLg on the same host with identical firmware, SoundFont, instruments, FX settings and sample rate. Record actual audio block sizes and audio backend versions. Use repeated runs, warm-up, controlled workload and identical distance traces where feasible. Measure callback duration, underruns, CPU, memory and end-to-end gesture-to-audio latency separately. Report median, p95, p99 and variability. A physical timing reference and audio capture are required for end-to-end latency; callback timing alone is insufficient. No comparative results are available yet.
